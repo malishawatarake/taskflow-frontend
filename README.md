@@ -133,3 +133,19 @@ Add screenshots of the Studio dashboard, both themes, and the ML category sugges
 - Authentication, authorization, and user-specific workspaces.
 - Persistent production storage and improved automated integration coverage.
 - A larger, independently evaluated ML dataset.
+
+## Live Demo
+
+- Application: https://malishawatarake.github.io/taskflow-frontend/
+- REST API: https://malisha.pythonanywhere.com/
+- API Documentation: https://malisha.pythonanywhere.com/docs
+
+## Release Status
+
+Version: 1.0.0
+Released: December 5, 2026
+Automated tests: 60 passed
+Deployment: Successful
+
+The public demo uses fictional data and read-only task
+access. Machine-learning classification remains interactive.
